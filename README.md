@@ -1,3 +1,5 @@
+Repository for BirmingHack hackathon project, *lazat-rus*, an **AI-based** recipe generator for leftover ingredients
+
 # Getting Started
 
 1. `npm i`
